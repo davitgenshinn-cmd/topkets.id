@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konser - Topkets</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/events.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="images/Garena.jpeg" alt="Topkets" class="logo-img">
+                <span class="logo-text">Topkets<span>.id</span></span>
+            </a>
+            
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="events.html" class="active">Konser</a></li>
+                    <li><a href="festival.html">Festival</a></li>
+                    <li><a href="teater.html">Teater</a></li>
+                    <li><a href="workshop.html">Workshop</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Cari event..." id="search-input">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <div class="auth-buttons">
+                    <a href="login.html" class="btn btn-outline">Masuk</a>
+                    <a href="register.html" class="btn btn-primary">Daftar</a>
+                </div>
+                <div class="user-menu" style="display: none;">
+                    <div class="user-avatar">
+                        <img src="images/avatar.png" alt="User">
+                        <span class="user-name">User</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="dropdown-menu">
+                        <a href="profile.html"><i class="fas fa-user"></i> Profil Saya</a>
+                        <a href="profile.html?section=my-tickets"><i class="fas fa-ticket-alt"></i> Tiket Saya</a>
+                        <a href="profile.html?section=wishlist"><i class="fas fa-heart"></i> Wishlist</a>
+                        <a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i> Keluar</a>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Events Page Content -->
+    <section class="events-page">
+        <div class="container">
+            <div class="page-header">
+                <h1 class="animate-fade-in-down">Konser Musik</h1>
+                <p class="animate-fade-in-up">Temukan konser musik terbaik dari artis favorit Anda</p>
+            </div>
+
+            <!-- Featured Banner -->
+            <div class="featured-banner scroll-reveal" style="background: linear-gradient(135deg, rgba(255, 90, 95, 0.9), rgba(255, 126, 95, 0.8)), url('https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80'); background-size: cover; background-position: center;">
+                <div class="banner-content">
+                    <h2>Coldplay: Music of the Spheres</h2>
+                    <p>Saksikan penampilan spektakuler dengan visual effects yang memukau</p>
+                    <a href="event-detail.html?id=coldplay" class="btn btn-primary">Beli Tiket</a>
+                </div>
+            </div>
+
+            <!-- Events Grid -->
+            <div class="events-section">
+                <div class="events-grid" id="konser-events">
+                    <!-- Events will be loaded by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Tentang Topkets</h3>
+                    <ul>
+                        <li><a href="#">Tentang Kami</a></li>
+                        <li><a href="#">Karir</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Kebijakan Privasi</a></li>
+                        <li><a href="#">Syarat & Ketentuan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Bantuan</h3>
+                    <ul>
+                        <li><a href="#">Pusat Bantuan</a></li>
+                        <li><a href="#">Cara Memesan</a></li>
+                        <li><a href="#">Pembayaran</a></li>
+                        <li><a href="#">Pengembalian Dana</a></li>
+                        <li><a href="#">Hubungi Kami</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Event</h3>
+                    <ul>
+                        <li><a href="events.html">Konser</a></li>
+                        <li><a href="festival.html">Festival</a></li>
+                        <li><a href="teater.html">Teater</a></li>
+                        <li><a href="workshop.html">Workshop</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Ikuti Kami</h3>
+                    <p>Jangan lewatkan update event terbaru dan penawaran spesial</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Topkets.id - All rights reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/events.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>

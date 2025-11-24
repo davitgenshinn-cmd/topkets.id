@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topkets - Tiket Konser & Event</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="images/Garena.jpeg" alt="Topkets" class="logo-img">
+                <span class="logo-text">Topkets<span>.id</span></span>
+            </a>
+            
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Beranda</a></li>
+                    <li><a href="events.html">Konser</a></li>
+                    <li><a href="festival.html">Festival</a></li>
+                    <li><a href="teater.html">Teater</a></li>
+                    <li><a href="workshop.html">Workshop</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Cari event..." id="header-search">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <div class="auth-buttons">
+                    <a href="login.html" class="btn btn-outline">Masuk</a>
+                    <a href="register.html" class="btn btn-primary">Daftar</a>
+                </div>
+                <div class="user-menu" style="display: none;">
+                    <div class="user-avatar">
+                        <img src="images/avatar.png" alt="User">
+                        <span class="user-name">User</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="dropdown-menu">
+                        <a href="profile.html"><i class="fas fa-user"></i> Profil Saya</a>
+                        <a href="profile.html?section=my-tickets"><i class="fas fa-ticket-alt"></i> Tiket Saya</a>
+                        <a href="profile.html?section=wishlist"><i class="fas fa-heart"></i> Wishlist</a>
+                        <a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i> Keluar</a>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="animate-fade-in-down">Temukan Pengalaman Terbaikmu</h1>
+            <p class="animate-fade-in-up">Jelajahi berbagai acara konser, festival, dan hiburan terbaik di Indonesia</p>
+            <div class="search-bar animate-fade-in-up">
+                <input type="text" placeholder="Cari konser, artis, atau lokasi..." id="hero-search">
+                <button id="hero-search-btn"><i class="fas fa-search"></i> Cari Event</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Kategori Populer</h2>
+            <div class="categories-grid">
+                <a href="events.html" class="category-card hover-lift">
+                    <div class="category-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>Konser Musik</h3>
+                    <p>Rock, Pop, Jazz, dan lainnya</p>
+                </a>
+                <a href="teater.html" class="category-card hover-lift">
+                    <div class="category-icon">
+                        <i class="fas fa-theater-masks"></i>
+                    </div>
+                    <h3>Teater</h3>
+                    <p>Drama, Musikal, Komedi</p>
+                </a>
+                <a href="festival.html" class="category-card hover-lift">
+                    <div class="category-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Festival</h3>
+                    <p>Musik, Seni, Budaya</p>
+                </a>
+                <a href="workshop.html" class="category-card hover-lift">
+                    <div class="category-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Workshop</h3>
+                    <p>Belajar dan Berkembang</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Events -->
+    <section class="events">
+        <div class="container">
+            <div class="events-header">
+                <h2 class="section-title">Event Mendatang</h2>
+                <a href="events.html" class="view-all">Lihat Semua <i class="fas fa-chevron-right"></i></a>
+            </div>
+            <div class="events-grid" id="upcoming-events">
+                <!-- Events will be loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Events -->
+    <section class="featured-events">
+        <div class="container">
+            <h2 class="section-title">Event Unggulan</h2>
+            <div class="featured-slider">
+                <div class="featured-slide active" data-event="coldplay">
+                    <div class="slide-content">
+                        <h3>Coldplay: Music of the Spheres World Tour</h3>
+                        <p>Experience the spectacular world tour of Coldplay with stunning visual effects and their greatest hits.</p>
+                        <a href="event-detail.html?id=coldplay" class="btn btn-primary">Beli Tiket Sekarang</a>
+                    </div>
+                </div>
+                <div class="featured-slide" data-event="java-jazz">
+                    <div class="slide-content">
+                        <h3>Java Jazz Festival 2024</h3>
+                        <p>Festival jazz terbesar di Indonesia dengan musisi jazz ternama dari dalam dan luar negeri.</p>
+                        <a href="event-detail.html?id=java-jazz" class="btn btn-primary">Beli Tiket Sekarang</a>
+                    </div>
+                </div>
+                <div class="featured-slide" data-event="dwp">
+                    <div class="slide-content">
+                        <h3>DWP 2023: Djakarta Warehouse Project</h3>
+                        <p>Festival musik elektronik terbesar di Asia Tenggara dengan lineup DJ internasional terbaik.</p>
+                        <a href="event-detail.html?id=dwp" class="btn btn-primary">Beli Tiket Sekarang</a>
+                    </div>
+                </div>
+                <div class="slider-nav">
+                    <div class="slider-dot active" data-slide="0"></div>
+                    <div class="slider-dot" data-slide="1"></div>
+                    <div class="slider-dot" data-slide="2"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">Cara Memesan Tiket</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Cari Event</h3>
+                    <p>Temukan event yang ingin Anda hadiri dengan mudah</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Pilih Tiket</h3>
+                    <p>Pilih jenis dan jumlah tiket yang diinginkan</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Bayar</h3>
+                    <p>Selesaikan pembayaran dengan metode pilihan Anda</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>E-Ticket</h3>
+                    <p>Terima e-ticket di email dan siap untuk menghadiri event</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Dapatkan Info Event Terbaru</h2>
+            <p>Berlangganan newsletter kami untuk mendapatkan informasi tentang event terbaru dan penawaran spesial</p>
+            <form class="newsletter-form" id="newsletter-form">
+                <input type="email" placeholder="Masukkan email Anda" required>
+                <button type="submit">Berlangganan</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Tentang Topkets</h3>
+                    <ul>
+                        <li><a href="#">Tentang Kami</a></li>
+                        <li><a href="#">Karir</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Kebijakan Privasi</a></li>
+                        <li><a href="#">Syarat & Ketentuan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Bantuan</h3>
+                    <ul>
+                        <li><a href="#">Pusat Bantuan</a></li>
+                        <li><a href="#">Cara Memesan</a></li>
+                        <li><a href="#">Pembayaran</a></li>
+                        <li><a href="#">Pengembalian Dana</a></li>
+                        <li><a href="#">Hubungi Kami</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Event</h3>
+                    <ul>
+                        <li><a href="events.html">Konser</a></li>
+                        <li><a href="festival.html">Festival</a></li>
+                        <li><a href="teater.html">Teater</a></li>
+                        <li><a href="workshop.html">Workshop</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Ikuti Kami</h3>
+                    <p>Jangan lewatkan update event terbaru dan penawaran spesial</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Topkets.id - All rights reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/home.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>

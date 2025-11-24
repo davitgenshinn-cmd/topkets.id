@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festival - Topkets</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/events.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="images/Garena.jpeg" alt="Topkets" class="logo-img">
+                <span class="logo-text">Topkets<span>.id</span></span>
+            </a>
+            
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="events.html">Konser</a></li>
+                    <li><a href="festival.html" class="active">Festival</a></li>
+                    <li><a href="teater.html">Teater</a></li>
+                    <li><a href="workshop.html">Workshop</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Cari festival..." id="search-input">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <div class="auth-buttons">
+                    <a href="login.html" class="btn btn-outline">Masuk</a>
+                    <a href="register.html" class="btn btn-primary">Daftar</a>
+                </div>
+                <div class="user-menu" style="display: none;">
+                    <div class="user-avatar">
+                        <img src="images/avatar.png" alt="User">
+                        <span class="user-name">User</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="dropdown-menu">
+                        <a href="profile.html"><i class="fas fa-user"></i> Profil Saya</a>
+                        <a href="profile.html?section=my-tickets"><i class="fas fa-ticket-alt"></i> Tiket Saya</a>
+                        <a href="profile.html?section=wishlist"><i class="fas fa-heart"></i> Wishlist</a>
+                        <a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i> Keluar</a>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Festival Page Content -->
+    <section class="events-page">
+        <div class="container">
+            <div class="page-header">
+                <h1 class="animate-fade-in-down">Festival Musik & Seni</h1>
+                <p class="animate-fade-in-up">Temukan festival musik, seni, dan budaya terbaik di Indonesia</p>
+            </div>
+
+            <!-- Featured Banner -->
+            <div class="featured-banner scroll-reveal" style="background: linear-gradient(135deg, rgba(0, 166, 153, 0.9), rgba(255, 90, 95, 0.8)), url('https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80'); background-size: cover; background-position: center;">
+                <div class="banner-content">
+                    <h2>We The Fest 2024</h2>
+                    <p>Festival musik terbesar dengan lineup artis internasional dan lokal</p>
+                    <a href="event-detail.html?id=we-the-fest" class="btn btn-primary">Lihat Detail</a>
+                </div>
+            </div>
+
+            <!-- Events Grid -->
+            <div class="events-section">
+                <div class="events-grid" id="festival-events">
+                    <!-- Events will be loaded by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Festival Categories -->
+            <div class="festival-categories">
+                <h2 class="section-title scroll-reveal">Jenis Festival</h2>
+                <div class="categories-grid">
+                    <div class="category-card scroll-reveal hover-lift">
+                        <div class="category-icon">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <h3>Festival Musik</h3>
+                        <p>Rock, Jazz, EDM, dan berbagai genre musik lainnya</p>
+                    </div>
+                    <div class="category-card scroll-reveal hover-lift">
+                        <div class="category-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Festival Seni</h3>
+                        <p>Pameran seni, instalasi, dan pertunjukan visual</p>
+                    </div>
+                    <div class="category-card scroll-reveal hover-lift">
+                        <div class="category-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3>Festival Kuliner</h3>
+                        <p>Food festival dan pesta kuliner dari berbagai daerah</p>
+                    </div>
+                    <div class="category-card scroll-reveal hover-lift">
+                        <div class="category-icon">
+                            <i class="fas fa-monument"></i>
+                        </div>
+                        <h3>Festival Budaya</h3>
+                        <p>Festival tradisional dan pertunjukan budaya nusantara</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Tentang Topkets</h3>
+                    <ul>
+                        <li><a href="#">Tentang Kami</a></li>
+                        <li><a href="#">Karir</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Kebijakan Privasi</a></li>
+                        <li><a href="#">Syarat & Ketentuan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Bantuan</h3>
+                    <ul>
+                        <li><a href="#">Pusat Bantuan</a></li>
+                        <li><a href="#">Cara Memesan</a></li>
+                        <li><a href="#">Pembayaran</a></li>
+                        <li><a href="#">Pengembalian Dana</a></li>
+                        <li><a href="#">Hubungi Kami</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Event</h3>
+                    <ul>
+                        <li><a href="events.html">Konser</a></li>
+                        <li><a href="festival.html">Festival</a></li>
+                        <li><a href="teater.html">Teater</a></li>
+                        <li><a href="workshop.html">Workshop</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Ikuti Kami</h3>
+                    <p>Jangan lewatkan update event terbaru dan penawaran spesial</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Topkets.id - All rights reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/events.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>
